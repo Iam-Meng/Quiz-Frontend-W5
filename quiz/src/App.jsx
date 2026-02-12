@@ -36,7 +36,7 @@ function App() {
         <label>Value in Euro</label>
         <input disabled value={dollarToEuro(valueDollars)} />
         {/* TODO */}
-        <button>Increase Price + 5</button>
+        <button onClick>Increase Price + 5</button>
         <input disabled value={increasePrice()} />
       </p>
     </main>
